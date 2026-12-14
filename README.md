@@ -9,6 +9,8 @@ I build online stores, from the pages shoppers browse to the tools staff use to 
 
 I developed the full website for Akdemir Optik, a Turkish eyewear retailer. I built the responsive storefront, the backend and the product management dashboard.
 
+**Stack** · PHP 8 · HTML · CSS · JavaScript · CSV and JSON storage
+
 [Visit the store](https://akdemiroptik.com/) · [Explore the catalogue](https://akdemiroptik.com/gozlukler/)
 
 [![Akdemir Optik desktop homepage with search and links to the full collection and polarised sunglasses](akdemir-desktop.png)](https://akdemiroptik.com/)
@@ -28,7 +30,9 @@ I used a two-column grid so shoppers can compare colours, frame sizes and prices
 
 #### Ordering and store management
 
-The store currently takes orders through WhatsApp after shoppers select items in their basket. Staff use the admin dashboard to manage the product catalogue.
+The store currently directs shoppers to WhatsApp from the basket. I built the admin dashboard for editing product details, prices, stock and images. The PHP application reads product data from CSV and stores order records in JSON.
+
+I also built barcode search, a dynamic XML sitemap and structured product data for search engines.
 
 </td>
 </tr>
