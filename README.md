@@ -1,6 +1,6 @@
 # İbrahim Başar Yapılcan
 
-**Full-Stack Web Developer · E-commerce**  
+**Full-Stack Web Developer · E-commerce**
 Ankara, Türkiye (UTC+3) · [@basaryapilcan](https://github.com/basaryapilcan)
 
 I build online stores, from the pages shoppers browse to the tools staff use to manage products. I use Codex and Antigravity in my development workflow.
@@ -37,6 +37,21 @@ I also built barcode search, a dynamic XML sitemap and structured product data f
 </td>
 </tr>
 </table>
+
+## Ulaş Çoban Coaching · Online coaching & personal brand website
+
+I designed and built a four-page static website for Turkish national bodybuilding champion and IFBB World runner-up Ulaş Çoban. Visitors can compare coaching programmes, calculate their daily calories and macros, and apply directly through WhatsApp.
+
+**Stack** · HTML · CSS · JavaScript · Node.js static build · AVIF and WebP image pipeline
+
+[Visit the website](https://ulascobancoaching.com/) · [View coaching packages](https://ulascobancoaching.com/paketler) · [Try the macro calculator](https://ulascobancoaching.com/analiz)
+
+### Coaching packages and interactive tools
+
+The site organizes four coaching tiers with duration and pricing comparisons tailored for both desktop and mobile screens, paired with a quick package picker and pre-filled WhatsApp application flows.
+
+- **Interactive calorie & macro calculator:** Visitors enter their measurements and goal to get instant daily targets and send their summary directly to WhatsApp.
+- **Performance & media:** Built with a zero-dependency Node.js static generator, responsive AVIF/WebP image sets, a lightbox podium gallery, FAQ, and structured metadata for search engines.
 
 ## Freelance availability
 
