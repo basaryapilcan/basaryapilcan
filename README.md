@@ -46,12 +46,28 @@ I designed and built a four-page static website for Turkish national bodybuildin
 
 [Visit the website](https://ulascobancoaching.com/) · [View coaching packages](https://ulascobancoaching.com/paketler) · [Try the macro calculator](https://ulascobancoaching.com/analiz)
 
+[![Ulaş Çoban Coaching desktop homepage with hero portrait, achievements bar and coaching call to action](ulas-desktop.png)](https://ulascobancoaching.com/)
+
 ### Coaching packages and interactive tools
 
 The site organizes four coaching tiers with duration and pricing comparisons tailored for both desktop and mobile screens, paired with a quick package picker and pre-filled WhatsApp application flows.
 
-- **Interactive calorie & macro calculator:** Visitors enter their measurements and goal to get instant daily targets and send their summary directly to WhatsApp.
-- **Performance & media:** Built with a zero-dependency Node.js static generator, responsive AVIF/WebP image sets, a lightbox podium gallery, FAQ, and structured metadata for search engines.
+<table>
+<tr>
+<td width="34%" valign="top"><img src="ulas-mobile.png" width="320" alt="Mobile coaching packages view with package card, pricing and fixed bottom navigation bar"></td>
+<td valign="top">
+
+#### Mobile-first packages & WhatsApp flow
+
+On mobile, visitors can compare package durations and pricing in a clean layout, switch between tiers with a quick picker, and jump straight to WhatsApp with a pre-filled application message. A fixed bottom navigation bar keeps packages, the macro calculator and WhatsApp within thumb reach.
+
+#### Interactive macro calculator & performance
+
+Visitors can enter their measurements and goal in the calorie and macro calculator to get instant daily targets and send their summary directly to WhatsApp. The site runs on a zero-dependency Node.js static build with responsive AVIF/WebP image sets, a lightbox podium gallery, FAQ and structured metadata.
+
+</td>
+</tr>
+</table>
 
 ## Freelance availability
 
